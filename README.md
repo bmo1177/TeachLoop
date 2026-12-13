@@ -4,40 +4,62 @@
 
 **Train how you communicate, not just what you know.**
 
-AI-powered communication coaching for technical professionals. Practice explaining concepts to different audiences, master system design communication, and get real-time feedback on clarity, structure, and vocabulary fit.
+AI-powered communication coaching for technical professionals. Practice explaining concepts to different audiences, rehearse system design answers under pressure, sketch architectures on a whiteboard — and get scored, specific feedback on clarity, structure, and audience fit.
 
-[![Live Demo](https://img.shields.io/badge/Demo-teach--loop--ten.vercel.app-C2410C?style=for-the-badge)](https://teach-loop-ten.vercel.app)
-
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-teach--loop--ten.vercel.app-C2410C?style=for-the-badge)](https://teach-loop-ten.vercel.app)
+[![CI](https://github.com/bmo1177/TeachLoop/actions/workflows/ci.yml/badge.svg)](https://github.com/bmo1177/TeachLoop/actions/workflows/ci.yml)
 [![Next.js](https://img.shields.io/badge/Next.js-15-black?logo=next.js)](https://nextjs.org)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react)](https://react.dev)
-[![License](https://img.shields.io/badge/License-MIT-yellow)](LICENSE)
-[![Deployed on Vercel](https://img.shields.io/badge/Deployed%20on-Vercel-black?logo=vercel)](https://teach-loop-ten.vercel.app)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-👉 **[Try the Live Demo](https://teach-loop-ten.vercel.app)** 👈
+**[Try the live demo](https://teach-loop-ten.vercel.app)** · No sign-up, no API key required
 
 </div>
 
 ---
 
+## Table of Contents
+
+- [Why TeachLoop?](#why-teachloop)
+- [How It Works](#how-it-works)
+- [Features](#features)
+- [Screenshots](#screenshots)
+- [Quick Start](#quick-start)
+- [Scripts](#scripts)
+- [Testing](#testing)
+- [Tech Stack](#tech-stack)
+- [Project Structure](#project-structure)
+- [AI Provider Chain](#ai-provider-chain)
+- [Deployment](#deployment)
+- [Themes](#themes)
+- [Accessibility](#accessibility)
+- [Browser Support](#browser-support)
+- [Security](#security)
+- [Contributing](#contributing)
+- [Known Limitations](#known-limitations)
+- [License](#license)
+
+---
+
 ## Why TeachLoop?
 
-Technical professionals often struggle to explain what they know. You can ace a code review but freeze when an executive asks "what does this actually do?" TeachLoop closes that gap.
+Technical professionals often struggle to explain what they know. You can ace a code review but freeze when an executive asks *"what does this actually do?"* TeachLoop closes that gap:
 
-- **Explain to real audiences** — Not just other engineers. Practice explaining to a curious 10-year-old, a non-technical recruiter, an executive, or a senior AI engineer.
-- **Master system design answers** — Tackle architecture questions under pressure with structured feedback on clarity, depth, and structure.
-- **Generate custom topic sets** — Practice any topic on demand (Kubernetes, GraphQL, React, etc.) with AI-generated questions and progressive hints.
-- **Sketch diagrams visually** — Explain architectures visually with an interactive whiteboard and automated layout evaluation.
-- **Get structured AI feedback** — Scored on clarity, audience-fit, analogies, vocabulary, and confidence, complete with end-of-session synthesis reports.
-- **Track your growth** — Review your past sessions with sparkline score trajectories and recurring pattern insights.
+- **Explain to real audiences** — not just other engineers. Practice with a curious 10-year-old, a non-technical recruiter, a junior developer, a C-suite executive, or a senior AI engineer.
+- **Master system design answers** — tackle architecture questions under pressure with structured feedback on clarity, depth, and structure.
+- **Generate custom topic sets** — practice any topic on demand (Kubernetes, GraphQL, React…) with AI-generated questions and progressive hints.
+- **Sketch diagrams visually** — explain architectures on an interactive Excalidraw whiteboard with automated layout evaluation.
+- **Get structured AI feedback** — scored on clarity, audience fit, analogies, vocabulary, and confidence, with an end-of-session synthesis report.
+- **Track your growth** — review past sessions with sparkline score trajectories and recurring-pattern insights, all stored locally in your browser.
 
 ---
 
 ## How It Works
 
-1. **Pick a Mode & Session Length** — Choose Teach Mode (5 target audiences), System Design Interview Mode, Custom AI Topics, or Whiteboard Sketch Mode. Set session length to 3 (Quick), 5 (Standard), or 7 (Deep) questions.
-2. **Spin the Wheel** — A randomized question is selected from curated question banks or generated on-the-fly.
-3. **Record Your Explanation** — Speak your answer via browser-native speech recognition or type it in. Tap progressive hints (Nudge, Concept Outline, Full Breakdown) whenever you need scaffolding.
-4. **Get Instant AI Feedback** — Receive immediate dimensional scoring, strong points, and specific fixes per question, followed by an overarching session report and growth tips.
+1. **Pick a mode & session length** — Teach, Interview, Custom, or Sketch (Whiteboard). Set the session to 3 (Quick), 5 (Standard), or 7 (Deep) questions.
+2. **Spin the wheel** — a question is picked at random from the curated banks (20 teach concepts, 16 system design questions) or generated on the fly for custom topics.
+3. **Answer out loud or in writing** — speak via browser-native speech recognition (with automatic transcript cleanup and optional AI polish) or type. Tap progressive hints whenever you need scaffolding.
+4. **Get instant feedback** — per-question dimensional scores, a strong point, and a specific fix, followed by a session report on your communication style, recurring strengths and flaws, and a weekly practice tip.
 
 ---
 
@@ -48,94 +70,101 @@ Technical professionals often struggle to explain what they know. You can ace a 
 | Mode | What You Do | Sample Topics |
 |------|------------|---------------|
 | **Teach** | Explain a technical concept to a chosen audience persona | Backpropagation, RAG, The Attention Mechanism, Mixture of Experts |
-| **Interview** | Answer system design & architectural questions under pressure | URL Shortener, CAP Theorem, Design a Rate Limiter, Eventual Consistency |
-| **Custom** | Generate AI questions on any technical domain with progressive hints | Kubernetes, GraphQL, React Hooks, Distributed Caching |
-| **Sketch (Whiteboard)** | Draw system diagrams on an interactive Excalidraw canvas | Rate Limiter Architecture, CNN Flow, DNS Resolution, Freeform |
+| **Interview** | Answer system design & architectural questions | URL Shortener, CAP Theorem, Design a Rate Limiter, Eventual Consistency |
+| **Custom** | Generate AI questions on any technical domain, with progressive hints | Kubernetes, GraphQL, React Hooks, Distributed Caching |
+| **Sketch** | Draw system diagrams on an interactive Excalidraw canvas | Rate Limiter Architecture, CNN Flow, DNS Resolution, Freeform |
 
 ### Five Audiences (Teach Mode)
 
-Each audience comes with contextual coaching guidance:
-
-- 🧒 **Curious 10-Year-Old** — Plain language, real-world analogies, no jargon
-- 👔 **Non-Technical Recruiter** — Business outcomes, clear impact, accessible framing
-- 🧑‍💻 **Junior Developer** — Technical depth with patience and solid fundamentals
-- 🎩 **C-Suite Executive** — Strategic framing, ROI focus, high-level trade-offs
-- 🤖 **Senior AI Engineer** — Full technical precision, edge cases, performance
+| Audience | Coaching Focus | Their Opening Asks… |
+|----------|----------------|---------------------|
+| 🧒 **Curious 10-Year-Old** | Physical analogies · intuition · no math | *"Wait, so is it like teaching a puppy new tricks?"* |
+| 👔 **Non-Technical Recruiter** | Business impact · pragmatism · product value | *"How did this technology improve user outcomes?"* |
+| 🧑‍💻 **Junior Developer** | Mental models · fundamentals first · edge cases | *"Can you walk me through the execution flow step by step?"* |
+| 🎩 **C-Suite Executive** | Risk vs. return · budget impact · high-level architecture | *"What is our competitive advantage and failure risk?"* |
+| 🤖 **Senior AI Engineer** | Mathematical rigor · trade-offs · failure modes | *"Which loss function did you optimize, and why not contrastive?"* |
 
 ### Configurable Session Length
 
-- **3 Questions** — Quick practice (5–7 minutes)
-- **5 Questions** — Standard session (10–15 minutes)
-- **7 Questions** — Deep practice (20+ minutes)
+| Length | Label | Time |
+|--------|-------|------|
+| 3 questions | Quick | ~5–7 minutes |
+| 5 questions | Standard | ~10–15 minutes |
+| 7 questions | Deep | ~20+ minutes |
 
-### Intelligent Voice Input
+### Voice Input & Transcript Cleanup
 
-Built-in Web Speech API integration with automatic cleanup:
+Built on the Web Speech API with a two-stage cleanup pipeline (`app/lib/transcript.js` → `POST /api/polish`):
 
-- Removes filler words ("um," "uh," "like," "you know")
-- Deduplicates repeated words
-- Punctuation and capitalization formatting
-- Real-time word count with ideal range guidance (80–200 words)
+- **Local cleanup (always on)** — removes filler words ("um", "uh", "like", "you know"), deduplicates repeated words, repairs voice-fragmentation, and fixes punctuation/capitalization.
+- **Optional AI polish** — one click restructures a dictated answer into clean paragraphs and lists via the `/api/polish` endpoint, preserving your vocabulary and never adding new claims. An undo bar lets you revert instantly.
+- **Live word count** with ideal-range guidance (80–200 words).
 
 ### Progressive Hint System
 
-Three levels of hints per question — start with a nudge, escalate to a full explanation if needed:
+Three levels of hints per curated question — start with a nudge, escalate only if needed:
 
-1. **Nudge** — A gentle push in the right direction
-2. **Concept Outline** — Key ideas organized for clarity
-3. **Full Explanation** — The complete technical breakdown
+1. **Nudge** — a gentle push in the right direction
+2. **Concept Outline** — key ideas organized for clarity
+3. **Full Explanation** — the complete technical breakdown
 
 ### Session Reports & Growth Tracking
 
-After completing a session, receive an end-of-session synthesis:
+After each session you'll receive an end-of-session synthesis:
 
-- **Communication style analysis** — How you naturally express ideas
-- **Recurring strengths** — What you consistently do well
-- **Growth areas** — Patterns to improve
-- **Weekly practice tip** — A concrete action to try
-- **Progress Tracking** — Up to 20 past sessions stored locally with sparkline trends and score badges (**Strong** · **Solid** · **Growing**)
+- **Communication style analysis** — how you naturally express ideas
+- **Recurring strengths & growth areas** — patterns across your answers
+- **Weekly practice tip** — one concrete action to try next
+- **Progress tracking** — up to 20 past sessions stored locally, with sparkline trends and score badges (**Strong** · **Solid** · **Growing**)
 
 ---
 
 ## Screenshots
 
 <div align="center">
-  <img src="public/screenshots/hero-home.webp" width="700" alt="TeachLoop Home and Practice Mode Selection" />
+  <img src="public/screenshots/hero-home.webp" width="700" alt="TeachLoop home screen with practice mode selection" />
   <br /><br />
-  <img src="public/screenshots/session-report.webp" width="700" alt="TeachLoop Session Report and Communication Analysis" />
+  <img src="public/screenshots/session-report.webp" width="700" alt="TeachLoop session report with communication style analysis" />
 </div>
 
 ---
 
 ## Quick Start
 
+### Prerequisites
+
+- **Node.js** 18.18+ (20 or 22 recommended — CI runs on Node 22)
+- **Optional AI keys** — a free NVIDIA NIM key (recommended) or an OpenRouter key, only for real AI scoring. With neither, the app runs in demo mode (see below).
+
+### Setup
+
 ```bash
-# Clone the repository
+# 1. Clone the repository
 git clone https://github.com/bmo1177/TeachLoop.git
 cd TeachLoop
 
-# Install dependencies
+# 2. Install dependencies
 npm install
 
-# Start development server
+# 3. Configure environment (optional — see Environment Variables below)
+cp .env.local.example .env.local
+
+# 4. Start the development server
 npm run dev
 ```
 
 Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-**No API key? No problem.** Without `OPENROUTER_API_KEY`, TeachLoop runs in **demo mode** with deterministic mock scoring — perfect for trying the full loop (teach → feedback → report) before configuring anything. Every screen clearly labels demo results, so it's never mistaken for real AI scoring.
-
-### Prerequisites
-
-- **Node.js** 18.18+ (20 or 22 recommended)
-- **Optional AI keys** — NVIDIA NIM (recommended, free) or OpenRouter, both free-tier. Required only for real AI scoring and custom generated topics; otherwise demo mode.
+> **No API key? No problem.** Without `NVIDIA_API_KEY` or `OPENROUTER_API_KEY`, TeachLoop runs in **demo mode** with deterministic mock scoring — the full loop (teach → feedback → report → whiteboard) works with zero configuration. Every demo result is tagged `demo: true` and labeled in the UI, so it's never mistaken for real AI scoring, and no upstream LLM call is ever made without a key.
 
 ### Environment Variables
 
+Keys are read server-side only (in the `/api/eval` and `/api/polish` routes); never expose them to the client.
+
 | Variable | Required | Description |
 |----------|----------|-------------|
-| `NVIDIA_API_KEY` | No | From [build.nvidia.com](https://build.nvidia.com) — recommended provider (free endpoint, ~1-3s responses). Default model: `nvidia/nemotron-3.5-bolt-e4b`, override with `NVIDIA_MODEL` |
-| `OPENROUTER_API_KEY` | No | Fallback provider from [OpenRouter](https://openrouter.ai/keys), used when no NVIDIA key is present. Override with `OPENROUTER_MODEL` |
+| `NVIDIA_API_KEY` | No | From [build.nvidia.com](https://build.nvidia.com) — recommended provider (free endpoint, ~1–3s responses). `NVIDIA_NIM_API_KEY` is accepted as an alias. Default model: `nvidia/nemotron-3.5-bolt-e4b`, override with `NVIDIA_MODEL` |
+| `OPENROUTER_API_KEY` | No | Fallback provider from [OpenRouter](https://openrouter.ai/keys), used only when no NVIDIA key is present. Default model: `nvidia/nemotron-3-super-120b-a12b:free`, override with `OPENROUTER_MODEL` |
 | — | — | With **neither** key configured, the app runs in demo mode (deterministic mock evaluation, clearly labeled in the UI) |
 
 ---
@@ -144,25 +173,26 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 | Command | Description |
 |---------|-------------|
-| `npm run dev` | Start development server |
-| `npm run build` | Create production build |
-| `npm run start` | Serve production build |
+| `npm run dev` | Start the development server |
+| `npm run build` | Create a production build |
+| `npm run start` | Serve the production build |
 | `npm run lint` | Run ESLint checks |
-| `npm run test` | Run Vitest unit test suite |
+| `npm run test` | Run the Vitest unit test suite |
 | `npm run test:watch` | Run Vitest in interactive watch mode |
 | `npm run test:e2e` | Run Playwright end-to-end tests |
 
-### Testing
+---
 
-TeachLoop maintains two automated testing suites:
+## Testing
 
-- **Unit Tests (Vitest)** — Validates pure logic across transcript cleanup, speech fragmentation fixes, session history management, API response schema validators, prompt template builders, and deterministic demo mocks.
+Two automated suites, plus a GitHub Actions CI gate on every push/PR to `main` (lint → unit tests → production build, on Node 22):
+
+- **Unit tests (Vitest)** — 75 tests across 6 files covering transcript cleanup and voice-fragmentation fixes, AI polish/provider logic, API prompt builders, response schema validators, the deterministic demo mock, and session-history utilities.
   ```bash
   npm run test
   ```
-- **End-to-End Tests (Playwright)** — Exercises the entire user journey (Teach mode, audience selection, wheel transitions, answer submission, demo badges, full session report generation, and past session persistence) plus Excalidraw whiteboard flows.
+- **End-to-end tests (Playwright)** — the full user journey (Teach mode, audience selection, wheel transitions, answer submission, demo badges, session report generation, past-session persistence) plus Excalidraw whiteboard flows. Excluded from CI for now; run locally:
   ```bash
-  # Install Playwright Chromium and OS dependencies (Linux/macOS/Windows)
   npx playwright install --with-deps chromium
   npm run test:e2e
   ```
@@ -176,60 +206,70 @@ TeachLoop maintains two automated testing suites:
 | **Framework** | [Next.js 15](https://nextjs.org) (App Router) |
 | **UI** | [React 19](https://react.dev) |
 | **Whiteboard** | [Excalidraw](https://excalidraw.com) |
-| **Animations** | [Motion](https://motion.dev) (Framer Motion) |
-| **Typography** | [Geist](https://vercel.com/font) font family |
+| **Animation** | [Motion](https://motion.dev) |
+| **Typography** | [Geist](https://vercel.com/font) |
 | **Icons** | [Phosphor Icons](https://phosphoricons.com) |
-| **AI Backend** | [NVIDIA NIM](https://build.nvidia.com) (default `nemotron-3.5-bolt-e4b`) → [OpenRouter](https://openrouter.ai) fallback → deterministic demo mode |
-| **Voice** | Web Speech API (browser-native) |
-| **Storage** | localStorage (sessions, whiteboards, themes) |
+| **AI Backend** | [NVIDIA NIM](https://build.nvidia.com) → [OpenRouter](https://openrouter.ai) fallback → deterministic demo mode |
+| **Voice** | Web Speech API (browser-native), with local cleanup + optional AI polish |
+| **Storage** | localStorage (sessions, whiteboards, theme) |
+| **PWA** | Web app manifest + service worker (`public/manifest.json`, `public/sw.js`) |
 
 ---
 
-## Architecture
+## Project Structure
 
 ```
 app/
-  page.js                          # App shell, state machine, error boundary
-  layout.js                        # Root layout, fonts, metadata, theme script
-  globals.css                      # Global styles and modular imports
-  styles/                          # 17 modular CSS stylesheets
-  api/eval/route.js                # AI evaluation and report proxy to OpenRouter
+  page.js                           # App shell, state machine, error boundary
+  layout.js                         # Root layout, fonts, metadata, theme script
+  globals.css                       # Global styles and modular imports
+  not-found.js · global-error.js    # Branded 404 / error pages
+  opengraph-image.js                # Generated social-share card
+  pricing/ · privacy/ · terms/      # Trust pages
+  styles/                           # 17 modular CSS stylesheets (tokens, themes, screens…)
+  api/
+    eval/route.js                   # Evaluation, question generation & report endpoint
+    polish/route.js                 # Dictated-transcript structuring endpoint
   components/
-    screens/
-      HomeScreen.js                # Hero, mode cards, session length picker, history
-      AudienceScreen.js            # Audience persona selection
-      WheelScreen.js               # Animated question selector wheel (reduced-motion aware)
-      SessionScreen.js             # Question card, textarea, voice input, hint drawer
-      FeedbackScreen.js            # Session synthesis report and style analysis
-      CustomModeScreen.js          # Custom topic question generator
-      CustomReviewScreen.js        # Review generated questions before starting
-      WhiteboardScreen.js          # Interactive drawing workspace with AI layout evaluation
-      LoadingEval.js               # Loading state animation
-    ui/
-      LogoMark.js                  # SVG logo mark
-      Nav.js                       # Top navigation bar
-      ProgressBar.js               # Session progress indicator
-      ScoreRing.js                 # Circular animated score gauge
-      Sparkline.js                 # Score trend sparkline
-      WhiteboardCanvas.js          # Excalidraw canvas wrapper
-      TemplateSelector.js          # Diagram templates
-      NotesPanel.js                # Written notes for visual explanations
-      OnboardingOverlay.js         # Guided onboarding tour
-  data/
-    questions.js                   # Teach + Interview question banks
-    audiences.js                   # Audience definitions + coaching advice
-    hints.js                       # 3-level progressive hints
-    templates.js                   # Whiteboard diagram starting templates
-  hooks/
-    useVoice.js                    # Web Speech API hook with cleanup
-    useSessionHistory.js           # Session history in localStorage
-    useWhiteboardHistory.js        # Whiteboard sketch history in localStorage
-    useOnboarding.js               # First-visit onboarding state
-  lib/
-    api.js                         # API helpers, prompt templates, whiteboard parser
-  providers/
-    ThemeProvider.js               # Theme context and theme switcher
+    screens/                        # Home, Audience, Wheel, Session, Feedback,
+                                    # CustomMode, CustomReview, Whiteboard, LoadingEval
+    ui/                             # Nav, Footer, LogoMark, LoopMotif, ProgressBar,
+                                    # ScoreRing, Sparkline, WhiteboardCanvas,
+                                    # TemplateSelector, NotesPanel, OnboardingOverlay
+  data/                             # Question banks, audiences, hints, templates
+  hooks/                            # useVoice, useSessionHistory,
+                                    # useWhiteboardHistory, useOnboarding
+  lib/                              # api.js (client + prompts), aiProviders.js,
+                                    # evalSchemas.js, mockAi.js (demo mode),
+                                    # transcript.js, sessionHistory.js
+  providers/ThemeProvider.js        # Theme context and theme switcher
+
+tests/                              # Vitest unit tests (6 files, 75 tests)
+e2e/                                # Playwright specs (core flow, whiteboard)
+.github/workflows/ci.yml            # CI: lint + test + build on Node 22
 ```
+
+---
+
+## AI Provider Chain
+
+Both API routes resolve a provider at request time (`app/lib/aiProviders.js`):
+
+1. **NVIDIA NIM** — if `NVIDIA_API_KEY` (or its `NVIDIA_NIM_API_KEY` alias) is set. Default model `nvidia/nemotron-3.5-bolt-e4b`, JSON mode forced, reasoning disabled.
+2. **OpenRouter** — if only `OPENROUTER_API_KEY` is set.
+3. **Demo mode** — if neither is set, requests are answered by a deterministic local mock (`app/lib/mockAi.js`) and tagged `demo: true`. The polish route falls back to the local transcript finalizer instead.
+
+Every model response is validated against a schema (`app/lib/evalSchemas.js`) before it reaches the client, with a 25-second timeout and one retry (exponential backoff on 429/5xx).
+
+---
+
+## Deployment
+
+TeachLoop deploys on [Vercel](https://teach-loop-ten.vercel.app) with zero required configuration (`vercel.json` declares the Next.js framework):
+
+1. Import the repository in Vercel.
+2. Optionally add `NVIDIA_API_KEY` and/or `OPENROUTER_API_KEY` (plus model overrides) in Project Settings → Environment Variables for real AI scoring — without them the deployment runs in demo mode.
+3. Deploy. No database or build customizations are needed; all user state lives in the browser.
 
 ---
 
@@ -239,11 +279,11 @@ Three built-in themes, persisted in localStorage:
 
 | Theme | Vibe |
 |-------|------|
-| **Sunrise Studio** | Warm neutrals, burnt orange accent — like a teacher's notebook *(default)* |
+| **Sunrise Studio** | Warm neutrals, burnt-orange accent — like a teacher's notebook *(default)* |
 | **Chalkboard** | Dark surface, yellow accent — a warm study room |
 | **Blue Hour** | Cool slate, blue accent — professional and calm |
 
-Switch themes from the navigation bar. Your choice persists across sessions.
+Switch themes from the navigation bar; your choice persists across sessions.
 
 ---
 
@@ -251,14 +291,11 @@ Switch themes from the navigation bar. Your choice persists across sessions.
 
 TeachLoop is built toward WCAG 2.1 AA goals:
 
-- **Keyboard navigation** with visible focus indicators on interactive elements
-- **Reduced motion** — Fully respected via `prefers-reduced-motion` (including wheel spin bypass)
+- **Keyboard navigation** with visible focus indicators
+- **Reduced motion** — fully respected via `prefers-reduced-motion` (including bypassing the wheel spin)
 - **Screen reader support** — ARIA labels, live regions, semantic HTML
-- **Voice + keyboard** — Input via Web Speech API with typed fallback
-- **Skip links** — Jump directly to main content
-- **Touch targets** — Minimum 44px on mobile
-- **Safe area insets** — Proper padding on iOS devices
-- **Print styles** — Clean layout when printing session reports
+- **Voice + keyboard** — Web Speech API input with a typed fallback everywhere
+- **Skip links**, **44px minimum touch targets**, **iOS safe-area insets**, and print styles for session reports
 
 ---
 
@@ -271,19 +308,22 @@ TeachLoop is built toward WCAG 2.1 AA goals:
 | **Safari** | Limited | Web Speech API support varies by version |
 | **Firefox** | Limited | Web Speech API support varies by version |
 
-Keyboard input works across all browsers. Voice input is a progressive enhancement.
+Keyboard input works across all browsers; voice input is a progressive enhancement.
 
 ---
 
 ## Security
 
+Applied to both `/api/eval` and `/api/polish`:
+
 - Rate limiting: 30 requests per minute per IP
-- Origin validation on the API endpoint
-- 15-second request timeout with exponential backoff retry
-- Multi-tier response schema validation (evaluations, custom questions, and session reports)
-- **Demo mode** — when no API key is configured the endpoint returns deterministic mock evaluations (clearly labeled `demo: true` in every response); no upstream LLM call is ever made without a key
-- User input is length-capped (12,000 chars) and never executed server-side
-- Security headers configured: `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`
+- Same-origin validation on the `Origin` header
+- 25-second upstream timeout with retry + exponential backoff on 429/5xx
+- Multi-tier response schema validation (evaluations, custom questions, session reports) before anything reaches the client
+- Input length caps (12,000 chars for evaluation prompts, 8,000 for polish); user input is never executed server-side
+- Provider keys are read only in server routes and never sent to the client
+- **Demo mode** — with no API key configured, no upstream LLM call is made; responses are deterministic local mocks tagged `demo: true`
+- Security headers via `next.config.mjs`: `X-Frame-Options: DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`, `Permissions-Policy: camera=(), microphone=(self), geolocation=()`
 - `X-Powered-By` header disabled
 
 ---
@@ -294,17 +334,18 @@ Contributions, suggestions, and issue reports are very welcome!
 
 1. Fork the repository
 2. Create your feature branch (`git checkout -b feature/my-new-feature`)
-3. Commit your changes (`git commit -m 'Add my feature'`)
-4. Push to the branch (`git push origin feature/my-new-feature`)
-5. Open a Pull Request
+3. Make your changes, then verify locally: `npm run lint && npm run test && npm run build` (these are the CI gates)
+4. Commit your changes (`git commit -m 'Add my feature'`)
+5. Push to the branch (`git push origin feature/my-new-feature`)
+6. Open a Pull Request
 
 ---
 
 ## Known Limitations
 
-- **localStorage Persistence** — Sessions and sketches are stored locally in browser storage. Clearing browser data clears your history. Cloud accounts and sync are on the roadmap.
-- **Voice Recognition Browser Variance** — Built on the standard Web Speech API, which works best in Chromium browsers (Chrome, Edge). Safari and Firefox provide varied support; keyboard input works everywhere.
-- **Free Tier AI Backend** — NVIDIA NIM free endpoint by default (OpenRouter free-tier fallback). Response latency and rate limits may vary based on upstream traffic.
+- **Browser-local persistence** — sessions and sketches live in localStorage; clearing browser data clears your history. Cloud accounts and sync are on the roadmap.
+- **Voice recognition varies by browser** — built on the Web Speech API, which works best in Chromium browsers (Chrome, Edge). Safari and Firefox support varies; keyboard input works everywhere.
+- **Free-tier AI backend** — NVIDIA NIM by default (OpenRouter free-tier fallback). Response latency and rate limits vary with upstream traffic; demo mode covers the gap when no key is configured.
 
 ---
 
